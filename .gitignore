@@ -1,0 +1,36 @@
+# Compiled output
+bin/
+*.class
+
+# Runtime-generated flat files
+Laptop.txt
+Phone.txt
+Inventory.txt
+
+# VS Code Java
+.classpath
+.project
+.settings/
+.vscode/
+
+# Build artifacts
+*.jar
+*.war
+*.ear
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse
+*.launch
+
+# Logs
+*.log
