@@ -141,9 +141,3 @@ The pipe-delimited format creates a parsing challenge: `Scanner.nextLine()` read
 ## Contributing
 
 Bug reports and improvements are welcome. Open an issue first to discuss any non-trivial change before submitting a PR.
-
----
-
-## License
-
-MIT — see [LICENSE](LICENSE) for details.
